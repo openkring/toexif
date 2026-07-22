@@ -17,6 +17,12 @@ to `meta/` as JSON, and sends any leftover original to the Trash.
         20231124201500.json
 ```
 
+## Repository contents
+
+- `toexif_watcher.py` — the watcher script (Python + watchdog + ExifTool)
+- `README.md` — this file
+- `LICENSE` — MIT
+
 ## How the date is chosen
 
 ExifTool reads everything the file knows about itself, and the script
@@ -144,3 +150,7 @@ launchctl load ~/Library/LaunchAgents/com.you.toexif.plist
   independently. They'll get the same timestamp prefix; the `.MOV`
   will get a `-2` suffix if it's processed after the `.HEIC`. If you
   want them grouped, that's a follow-up feature.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
